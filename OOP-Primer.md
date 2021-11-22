@@ -14,7 +14,10 @@ This wiki is a primer for all the OOP terminology you will see in this repositor
 - A class variable (static variable) is a variable that is shared across all instances of the same class type. For example, if we have a Warrior class inside of a game, what if we wanted to know how many Warriors we had? We can use the keyword "static" just in front of a variable declaration inside of a class definition to essentially make it global amongst all instances of that class. 
 
 # Composition
- - Composition is when one class is composed of, or made up of other classes. In other words, one class can be created, and then used as a member variable in another class. For example, a car is composed of tires, a steering wheel, windows, etc. 
+ - Composition is when one class is composed of, or made up of other classes. In other words, one class can be created, and then used as a member variable in another class. For example, a car is composed of tires, a steering wheel, windows, etc.  
+
+# Constructor 
+ - A constructor 
 
 # Links
 These are all of the articles I used in defining the terminology above.
@@ -27,5 +30,7 @@ These are all of the articles I used in defining the terminology above.
  - [Class Variable](https://www.geeksforgeeks.org/variables-in-c/)  
 
  - [Composition](https://programmingdigest.com/c-composition-with-programming-example/)  
+
+ - [Constructor](https://www.geeksforgeeks.org/constructors-c/)  
 
  - 
