@@ -117,7 +117,32 @@ void Function(char param1, double param2) {
 ```  
 
 # Polymorphism  
- > 
+ > Polymorphism is describes the fact that something can take many forms. In object-oriented programming, polymorphism occurs when we overload functions, which is known as compile-time polymorphism, or static polymorphism. It can also occur when a child class, or a derived class inherits a function from a parent class, and overrides it by redefining it. This form of polymorphism is known as runtime polymorphism, or dynamic polymorphism.  
+Runtime Polymorphism Example:  
+![](https://stackify.com/wp-content/uploads/2017/12/word-image-13.png)  
+
+# Public/Private/Protected  
+ > Within a class, there are three different access levels you can assign to the member variables/functions of said class. The first access level, and the most accessible of the three, is the "public" access level. This access level allows any outside function or class to use its members. The second access level, and the most inaccessible of the three, is the "private" access level. This access level only allows the member functions of the current class to access the contents of this level; although, you could use the "friend" keyword to get around it. The third access level is the protected access level. This access level only allows access to the classes that are derived from the current class.  
+
+# Static  
+ > Using the "static" keyword before a variable declaration essential makes it a global variable, whether the variable resides in a function or a class. What really happens is that a space memory is allocated in order to expand the lifetime of the variable to that of the program.  
+
+# Virtual  
+ > The "virtual" keyword simply states to the compiler that the following method within a class is allowed to be overridden or redefined in the derived subclasses.  
+Example Code:  
+```cpp
+class Base{
+  virtual void print() {
+    cout << "In Base!\n";
+  }
+};
+
+class Derived: public Base{
+  void print() override {
+    cout << "In Derived!\n";
+  }
+}
+```
 
 # Links/Citation
 These are all of the articles I used in acquiring information to define the terminology above.
@@ -149,4 +174,12 @@ These are all of the articles I used in acquiring information to define the term
 
  - [Object](https://www.w3schools.com/cpp/cpp_classes.asp)  
 
- - [Overloading](https://docs.microsoft.com/en-us/cpp/cpp/function-overloading?view=msvc-170)
+ - [Overloading](https://docs.microsoft.com/en-us/cpp/cpp/function-overloading?view=msvc-170)  
+
+ - [Polymorphism](https://stackify.com/oop-concept-polymorphism/)
+
+ - [Public/Private/Protected](https://newbedev.com/what-are-public-private-and-protected-in-object-oriented-programming)  
+
+ - [Static](https://www.geeksforgeeks.org/static-keyword-cpp/)  
+
+ - [Virtual](https://www.programiz.com/cpp-programming/virtual-functions)
