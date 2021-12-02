@@ -8,7 +8,7 @@ Most of these definitions are written in my own words based on the articles I us
  > Attributes are simply the member variables and methods defined within a class.  
 
 # Class
- > A class is the basis of Object-Oriented Programming. Classes are used to group together data and the functions that work on said data. They can have three different access levels within them. The first one is "private". Classes are private by default, meaning you don't have to use the keyword "private:" in order to store class members (attributes) as private. The second access level is "protected". This access level is used mainly when working with inheritance. The third access level is "public". This access level can be accessed by any other outside object or function within the program.  
+ > A class is the basis of Object-Oriented Programming. Classes are used to group together data and the functions that work on said data. It is also a user-defined data type. They can have three different access levels within them. The first one is "private". Classes are private by default, meaning you don't have to use the keyword "private:" in order to store class members (attributes) as private. The second access level is "protected". This access level is used mainly when working with inheritance. The third access level is "public". This access level can be accessed by any other outside object or function within the program.  
 Example Code:  
 ```cpp
 class MyClass {
@@ -83,7 +83,18 @@ Inheritance:
  > Methods are what you call functions declared and defined within a classes definition. They are used specifically to manipulate the data that is tied to a class.  
 
 # Multiple Inheritance  
- > When inheriting
+ > When inheriting, the child class does not have to inherit from a single parent class. A child class can inherit from as many parent classes as it wants.  
+Example:  
+![](http://www.trytoprogram.com/images/multiple-inheritance-768x310.jpg)  
+
+# Object  
+ > An object is when an instance of a class is created. You can think of a class as the blueprint for an object, and it is a user-defined data type. In other words, it is a data type that you as the programmer define yourself. So when we create an instance of an object, we use the name of the class we created as the data type, while giving the actual object a regular variable name. You can then use the dot operator('.') to access the data members of the created object.  
+Example:  
+```cpp
+int main() { 
+  MyClass Base;
+}
+```
 
 # Links/Citation
 These are all of the articles I used in acquiring information to define the terminology above.
@@ -111,4 +122,6 @@ These are all of the articles I used in acquiring information to define the term
 
  - [Method](https://brilliant.org/wiki/methods-oop/)  
 
- - []()
+ - [Multiple Inheritance](http://www.trytoprogram.com/cplusplus-programming/multiple-inheritance/)  
+
+ - [Object]()
