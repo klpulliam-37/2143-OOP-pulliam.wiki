@@ -89,18 +89,41 @@ Example:
 
 # Object  
  > An object is when an instance of a class is created. You can think of a class as the blueprint for an object, and it is a user-defined data type. In other words, it is a data type that you as the programmer define yourself. So when we create an instance of an object, we use the name of the class we created as the data type, while giving the actual object a regular variable name. You can then use the dot operator('.') to access the data members of the created object.  
-Example:  
+Example Code:  
 ```cpp
 int main() { 
   MyClass Base;
 }
-```
+```  
+
+# Overloading  
+ > Overloading allows there to be two functions of the same name within the same scope of each other without generating any errors. The only condition that needs to be met when overloading is that the one of the copies of the function/operator needs to have a different parameter list than the other.  
+Example Code:  
+```cpp
+// Variant 1 
+void Function(int param1) {
+
+}
+
+// Variant 2
+void Function(int param1, int param2) {
+
+}
+
+// Variant 3
+void Function(char param1, double param2) {
+  
+}
+```  
+
+# Polymorphism  
+ > 
 
 # Links/Citation
 These are all of the articles I used in acquiring information to define the terminology above.
  - [Abstraction](https://www.geeksforgeeks.org/abstraction-in-c/?ref=gcse)  
 
- - [Attributes/Properties](https://www.w3schools.com/cpp/cpp_classes.asp#:~:text=Attributes%20and%20methods%20are%20basically,%22blueprint%22%20for%20creating%20objects.)  
+ - [Attributes/Properties](https://www.w3schools.com/cpp/cpp_classes.asp)  
 
  - [Class](https://www.geeksforgeeks.org/c-classes-and-objects/?ref=gcse)  
 
@@ -124,4 +147,6 @@ These are all of the articles I used in acquiring information to define the term
 
  - [Multiple Inheritance](http://www.trytoprogram.com/cplusplus-programming/multiple-inheritance/)  
 
- - [Object]()
+ - [Object](https://www.w3schools.com/cpp/cpp_classes.asp)  
+
+ - [Overloading](https://docs.microsoft.com/en-us/cpp/cpp/function-overloading?view=msvc-170)
