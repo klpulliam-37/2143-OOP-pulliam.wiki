@@ -67,7 +67,17 @@ class className{
 
 # Inheritance  
  > Inheritance is an extremely important portion of object-oriented programming. It is used in order to avoid writing repeating code within a program usually pertaining to the creation of classes.  
-![](https://media.geeksforgeeks.org/wp-content/uploads/inheritance.png)
+Example:  
+![](https://media.geeksforgeeks.org/wp-content/uploads/inheritance.png)  
+
+# Instance Variable  
+ > An instance variable is a variable that is declared within a class; however, it is still outside any of the constructors or methods of the class. You can also apply access modifiers to these variables within the class.  
+
+# Member Variable  
+ > Member Variable consists of two types of variable types within a class. There are static member variables(class variables), and there are instance variables.  
+
+# Method  
+ > Methods
 
 # Links/Citation
 These are all of the articles I used in acquiring information to define the terminology above.
@@ -89,8 +99,10 @@ These are all of the articles I used in acquiring information to define the term
 
  - [Inheritance](https://www.geeksforgeeks.org/inheritance-in-c/?ref=gcse)  
 
- - [Instance Variable]()  
+ - [Instance Variable](https://en.wikipedia.org/wiki/Instance_variable)  
 
- - [Member Variable]()  
+ - [Member Variable](https://en.wikipedia.org/wiki/Member_variable)  
 
- - 
+ - [Method](https://brilliant.org/wiki/methods-oop/)  
+
+ - []()
