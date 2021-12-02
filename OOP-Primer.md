@@ -1,4 +1,5 @@
- This page is a primer for all the OOP terminology you will see in this repository.
+This page is a primer for all the OOP terminology you will see in this repository.  
+Most of these definitions are written in my own words based on the articles I used for research.
 
 # Abstraction:  
  > Abstraction is used widely in programming. It refers to the act of hiding all of the details (or implementation) of something while providing someone with the necessary information to interact with the abstracted data.
@@ -66,9 +67,11 @@ class className{
 ```
 
 # Inheritance  
- > Inheritance is an extremely important portion of object-oriented programming. It is used in order to avoid writing repeating code within a program usually pertaining to the creation of classes.  
-Example:  
+ > Inheritance is an extremely important portion of object-oriented programming. It is used in order to avoid writing repeating code within a program usually pertaining to the creation of classes. When inheriting, you essentially pass on a copy of the "parent" class's code to the "child" class's code.  
+Repeating Code:  
 ![](https://media.geeksforgeeks.org/wp-content/uploads/inheritance.png)  
+Inheritance:  
+![](https://media.geeksforgeeks.org/wp-content/uploads/inheritance2.png)  
 
 # Instance Variable  
  > An instance variable is a variable that is declared within a class; however, it is still outside any of the constructors or methods of the class. You can also apply access modifiers to these variables within the class.  
@@ -77,7 +80,10 @@ Example:
  > Member Variable consists of two types of variable types within a class. There are static member variables(class variables), and there are instance variables.  
 
 # Method  
- > Methods
+ > Methods are what you call functions declared and defined within a classes definition. They are used specifically to manipulate the data that is tied to a class.  
+
+# Multiple Inheritance  
+ > When inheriting
 
 # Links/Citation
 These are all of the articles I used in acquiring information to define the terminology above.
