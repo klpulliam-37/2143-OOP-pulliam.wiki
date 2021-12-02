@@ -128,7 +128,7 @@ Runtime Polymorphism Example:
  > Using the "static" keyword before a variable declaration essential makes it a global variable, whether the variable resides in a function or a class. What really happens is that a space memory is allocated in order to expand the lifetime of the variable to that of the program.  
 
 # Virtual  
- > The "virtual" keyword simply states to the compiler that the following method within a class is allowed to be overridden or redefined in the derived subclasses.  
+ > The "virtual" keyword simply states to the compiler that the following method within a class is allowed to be overridden or redefined in the derived subclasses. You can also use the "override" keyword after the redefined method in the derived class to ensure that the method is allowed to be overridden.  
 Example Code:  
 ```cpp
 class Base{
